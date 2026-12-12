@@ -1,0 +1,8 @@
+# Evaluation-only config: BDD100K val subset produced by scripts/bdd_to_yolo.py
+path: /data/bdd_yolo
+train: images/val   # unused for evaluation, but required by Ultralytics
+val: images/val
+names:
+  0: red
+  1: green
+  2: yellow

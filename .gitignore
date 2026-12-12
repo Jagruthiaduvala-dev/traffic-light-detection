@@ -234,3 +234,27 @@ runs/
 
 # Credentials
 kaggle.json
+
+# ===== Added for the pipeline scripts =====
+*.engine
+
+# Datasets and anything derived from them
+data/
+datasets/
+bdd100k/
+bdd_yolo/
+lisa_yolo/
+*.tfrecord
+*.tfrecord.gz
+
+# Videos and bulk frames (Waymo videos must stay private)
+*.mp4
+*.avi
+*.mov
+*.mkv
+frames/
+waymo*/
+!assets/*.mp4
+
+# Training outputs
+runs/
