@@ -1,0 +1,13 @@
+# Example data config. Edit the paths to where you converted LISA and BDD100K.
+# Each folder follows the YOLO layout: <dir>/images/<split>/*.jpg and <dir>/labels/<split>/*.txt
+train:
+  - /data/lisa_yolo/images/train
+  - /data/bdd_yolo/images/train
+val:
+  - /data/lisa_yolo/images/val
+  - /data/bdd_yolo/images/val
+test: /data/lisa_yolo/images/test   # LISA held-out test split
+names:
+  0: red
+  1: green
+  2: yellow
