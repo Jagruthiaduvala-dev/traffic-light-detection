@@ -6,9 +6,9 @@ and a free dash-cam clip it never saw in training.
 
 > Research / learning project. Not safety-certified. Do not use it to control a vehicle.
 
-<!-- Add the demo here once assets/ is filled in:
-![demo](assets/pexels_still_1.jpg)
--->
+![Pexels demo](assets/pexels_still_1.jpg)
+
+[Watch the annotated demo video](assets/pexels_demo.mp4) (video by Jabriel on Pexels)
 
 ## Why the first version failed
 
